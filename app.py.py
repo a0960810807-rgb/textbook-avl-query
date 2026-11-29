@@ -471,6 +471,6 @@ class Handler(BaseHTTPRequestHandler):
 if __name__ == "__main__":
     host = os.environ.get("HOST", "127.0.0.1")
     port = int(os.environ.get("PORT", 8000))
-    server = HTTPServer((host, port), Handler)
+    server = HTTPServer((0000, port), Handler)
     print(f"伺服器已啟動！請打開瀏覽器前往： http://127.0.0.1:{port}")
     server.serve_forever()
